@@ -339,7 +339,7 @@ void feed_dog_task(void)
 void check_and_show_modul(void)
 {
 	
-	sFWHA01_t.model = HA04;
+	sFWHA01_t.model = HA05;
     TranferPicturetoTFT_LCD(0, 0, 480, 320, LOGO);
 	TranferPicturetoTFT_LCD(0, 0, 480, 320, LOGO);
 }
