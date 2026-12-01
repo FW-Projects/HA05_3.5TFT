@@ -641,10 +641,10 @@ void show_icon(void)
 			if (sFWHA01_t.page == SET_VERSION_PAGE_CN)
 			{
 				/* software vision*/
-				LCD_VISION(vision_1.x, vision_1.y, vision_1.len, vision_1.fc, vision_1.bc, vision_1.sizey);
+				LCD_VISION(vision_1.x+15, vision_1.y, vision_1.len, vision_1.fc, vision_1.bc, vision_1.sizey);
 
 				/* hardware vision*/
-				LCD_VISION_1(vision_1.x, vision_1.y + 50, vision_1.len, vision_1.fc, vision_1.bc, vision_1.sizey);
+				LCD_VISION_1(vision_1.x+15, vision_1.y + 50, vision_1.len, vision_1.fc, vision_1.bc, vision_1.sizey);
 			}
 		 show_step++;
         break;
@@ -1318,6 +1318,10 @@ static void show_temp(void)
 						}
 					}
 				}
+				if (sFWHA01_t.run_mode == Cold_Mode)
+                {
+                   wind_to_display = sFWHA01_t.system_parameter.cold_mode_set_air;
+                }
 			}	
 			show_step = 0;
 		break;
@@ -1721,8 +1725,8 @@ void show_navigation_bar(void)
     // 首次绘制导航栏
     if (!first_draw)
     {
-		TranferPicturetoTFT_LCD(0, 0, 480, 30, NAVIGATION_BAR_HA05);
-        LCD_VISION(vision_2.x, vision_2.y, vision_2.len, vision_2.fc, vision_2.bc, vision_2.sizey);
+		TranferPicturetoTFT_LCD(0, 0, 480, 30, NAVIGATION_BAR);
+        LCD_VISION(vision_2.x+8, vision_2.y, vision_2.len, vision_2.fc, vision_2.bc, vision_2.sizey);
         sFWHA01_t.last_speak_state = RESET_VALUE;
         first_draw = true;
     }

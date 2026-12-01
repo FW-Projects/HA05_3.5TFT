@@ -37,7 +37,7 @@
 
 /* private typedef -----------------------------------------------------------*/
 /* add user code begin private typedef */
-#define SOFTWARE_VERSTION "V1.1.4"
+#define SOFTWARE_VERSTION "V1.1.5"
 #define HARDWARE_VERSTION "V1.0.1"
 /* add user code end private typedef */
 

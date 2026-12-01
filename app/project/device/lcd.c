@@ -2174,6 +2174,7 @@ void LCD_Show_Curve(uint16_t x1, uint16_t y1, uint16_t x2, uint16_t y2,
 
 void LCD_VISION(uint16_t x, uint16_t y,  uint8_t len, uint16_t fc, uint16_t bc, uint8_t sizey)
 {
+	#if 0
 	uint8_t t, temp;
     uint8_t enshow = 0;
     uint8_t sizex = sizey / 2;
@@ -2203,10 +2204,14 @@ void LCD_VISION(uint16_t x, uint16_t y,  uint8_t len, uint16_t fc, uint16_t bc, 
 		}
         
     }
+	#endif
+	LCD_ShowString(x, y, (unsigned char *)SOFTWARE_VERSTION, fc, bc, sizey, 0);
+	
 }
 
 void LCD_VISION_1(uint16_t x, uint16_t y,  uint8_t len, uint16_t fc, uint16_t bc, uint8_t sizey)
 {
+	#if 0
 	uint8_t t, temp;
     uint8_t enshow = 0;
     uint8_t sizex = sizey / 2;
@@ -2236,4 +2241,6 @@ void LCD_VISION_1(uint16_t x, uint16_t y,  uint8_t len, uint16_t fc, uint16_t bc
 		}
         
     }
+	#endif
+	LCD_ShowString(x, y, (unsigned char *)HARDWARE_VERSTION, fc, bc, sizey, 0);
 }

@@ -215,7 +215,7 @@ static void get_handle_error_state(HA01_Handle *this)
 
 					
 					/* 5 * 200  = 1000ms */
-					if (this->system_parameter.error_time > ERROR_TIME*2)
+					if (this->system_parameter.error_time > ERROR_TIME*2 )
 					{
 						if (this->system_parameter.actual_air < MIN_ACTUAL_AIR)
 						{
@@ -225,7 +225,7 @@ static void get_handle_error_state(HA01_Handle *this)
 							break;
 						}
 
-					} 
+					}
 
 					/* 5 * 200 / 2 = 500ms */
 					if (this->system_parameter.error_time > ERROR_TIME)

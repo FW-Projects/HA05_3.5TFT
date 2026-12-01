@@ -3,7 +3,7 @@
 #include "at32f415.h"
 #include "stdbool.h"
 
-#define SOFTWARE_VERSTION "V1.1.4"
+#define SOFTWARE_VERSTION "V1.1.5"
 #define HARDWARE_VERSTION "V1.0.1"
 
 
